@@ -358,3 +358,903 @@ h2 span{color:var(--mint)}
 @media (max-width:640px) {
   .ambient-field { background-image:url("../assets/background-v5-mobile.svg"); }
 }
+
+
+/* ==========================================================================
+   Napse art-direction refinement — 2026-11-30
+   Design-only overrides. Existing copy, labels, claims and asset masters stay
+   untouched. Authority: Foundations Creative Engineering Spec + art direction
+   playbook. This layer refines hierarchy, rhythm and responsive composition.
+   ========================================================================== */
+
+:root {
+  --space-section: clamp(112px, 8.2vw, 136px);
+}
+
+body {
+  font-size: 16px;
+}
+
+.eyebrow {
+  font-size: 11px;
+  letter-spacing: .15em;
+}
+
+.section-index {
+  font-size: 11px;
+}
+
+h2 {
+  font-size: clamp(44px, 3.6vw, 52px);
+  line-height: 1.08;
+}
+
+.section-lead {
+  max-width: 690px;
+  font-size: 17px;
+  line-height: 1.72;
+}
+
+/* Hero: stronger editorial hierarchy, calmer line breaks, better asset balance. */
+.hero {
+  min-height: 790px;
+  padding-top: 66px;
+  padding-bottom: 34px;
+}
+
+.hero-grid {
+  min-height: 660px;
+  grid-template-columns: minmax(0, 1.06fr) minmax(0, .94fr);
+  gap: clamp(28px, 3vw, 44px);
+}
+
+.hero-copy {
+  max-width: 700px;
+  padding-bottom: 12px;
+}
+
+.hero-eyebrow {
+  margin-bottom: 24px;
+  font-size: 11px;
+}
+
+.hero h1 {
+  max-width: 690px;
+  margin-bottom: 24px;
+  font-size: clamp(64px, 4.85vw, 70px);
+  font-weight: 750;
+  line-height: 1.015;
+  letter-spacing: -.062em;
+  text-transform: none;
+}
+
+.hero h1 span {
+  display: block;
+}
+
+.hero-lead {
+  max-width: 580px;
+  font-size: 19px;
+  line-height: 1.65;
+}
+
+.hero-actions {
+  gap: 14px;
+  margin-top: 32px;
+}
+
+.hero-note {
+  margin-top: 18px;
+  font-size: 12px;
+  line-height: 1.65;
+}
+
+.hero-principles {
+  gap: 12px 22px;
+  margin-top: 30px;
+}
+
+.hero-principles li {
+  font-size: 12px;
+}
+
+.hero-visual {
+  min-height: 660px;
+}
+
+.hero-character {
+  width: 112%;
+  max-height: 820px;
+  transform: translate(4%, 1%);
+}
+
+/* Editorial content: body copy regains a stable reading size and measure. */
+.context-heading {
+  margin-bottom: 54px;
+}
+
+.signals-grid {
+  gap: 28px;
+}
+
+.signal-item {
+  grid-template-columns: 30px minmax(0, 1fr);
+  gap: 12px;
+  padding-top: 20px;
+}
+
+.signal-number {
+  font-size: 13px;
+}
+
+.signal-item h3,
+.capability-row h3 {
+  font-size: 20px;
+  line-height: 1.25;
+}
+
+.signal-item p,
+.capability-row p,
+.process-step p,
+.responsibility-side li,
+.faq-answer p {
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+.capability-row {
+  grid-template-columns: 38px minmax(190px, .74fr) minmax(0, 1.26fr);
+  gap: 22px;
+  padding-block: 27px;
+}
+
+.capability-number,
+.step-index {
+  font-size: 12px;
+}
+
+.process-heading {
+  margin-bottom: 62px;
+}
+
+.process-timeline {
+  gap: 22px;
+}
+
+.process-step {
+  padding-top: 36px;
+}
+
+.process-step h3 {
+  max-width: 210px;
+  font-size: 20px;
+  line-height: 1.25;
+}
+
+.process-step p {
+  max-width: 235px;
+}
+
+.responsibility-heading {
+  margin-bottom: 48px;
+}
+
+.responsibility-side {
+  padding-top: 36px;
+  padding-bottom: 38px;
+}
+
+.responsibility-side h3 {
+  font-size: 26px;
+  line-height: 1.2;
+}
+
+.responsibility-label {
+  font-size: 11px;
+}
+
+/* Architecture: turn the existing nodes into a readable left-to-right model.
+   The original labels and accessible diagram description are unchanged. */
+.architecture-panel {
+  gap: clamp(32px, 4vw, 58px);
+  padding: clamp(44px, 4.5vw, 64px);
+}
+
+.architecture-copy h2 {
+  font-size: clamp(36px, 3.35vw, 46px);
+  line-height: 1.08;
+}
+
+.architecture-lead {
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.architecture-note {
+  font-size: 12px;
+}
+
+.architecture-visual {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-rows: minmax(270px, 1fr);
+  place-items: center;
+  gap: 12px;
+  min-height: 340px;
+  padding: 26px 8px 38px;
+  overflow: visible;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+.architecture-visual::before {
+  top: 50%;
+  right: 6%;
+  bottom: auto;
+  left: 6%;
+  width: auto;
+  height: 1px;
+  border-radius: 0;
+  background: linear-gradient(90deg, transparent, rgba(52,140,111,.42) 12%, rgba(52,140,111,.42) 88%, transparent);
+  filter: none;
+}
+
+.architecture-orbit,
+.architecture-lines {
+  display: none;
+}
+
+.architecture-node {
+  position: relative;
+  inset: auto;
+  display: flex;
+  width: 100%;
+  min-width: 0;
+  min-height: 88px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 7px;
+  border: 1px solid rgba(220,231,226,.96);
+  border-radius: 12px;
+  background: rgba(255,255,255,.97);
+  box-shadow: 0 10px 22px rgba(8,23,21,.08);
+  color: var(--ink);
+  font-size: 10px;
+  line-height: 1.3;
+  letter-spacing: .09em;
+  text-align: center;
+}
+
+.architecture-node .node-symbol {
+  font-size: 20px;
+  line-height: 1;
+}
+
+.node-top {
+  top: auto;
+  left: auto;
+  grid-column: 1;
+  grid-row: 1;
+  transform: none;
+}
+
+.node-left {
+  top: auto;
+  left: auto;
+  grid-column: 2;
+  grid-row: 1;
+  transform: none;
+}
+
+.architecture-core {
+  position: relative;
+  grid-column: 3;
+  grid-row: 1;
+  width: 126px;
+  height: 126px;
+}
+
+.node-right {
+  top: auto;
+  right: auto;
+  grid-column: 4;
+  grid-row: 1;
+  transform: none;
+}
+
+.node-bottom {
+  right: auto;
+  bottom: auto;
+  left: auto;
+  grid-column: 5;
+  grid-row: 1;
+  transform: none;
+}
+
+.node-top::after,
+.node-left::after,
+.architecture-core::after,
+.node-right::after {
+  position: absolute;
+  top: 50%;
+  right: -12px;
+  width: 0;
+  height: 0;
+  border-top: 5px solid transparent;
+  border-bottom: 5px solid transparent;
+  border-left: 6px solid rgba(52,140,111,.9);
+  content: "";
+  transform: translateY(-50%);
+}
+
+.architecture-core::after {
+  right: -8px;
+}
+
+.core-mark {
+  font-size: 38px;
+}
+
+.architecture-core strong {
+  font-size: 10px;
+}
+
+.architecture-core small,
+.diagram-label {
+  font-size: 10px;
+}
+
+.diagram-label {
+  right: 0;
+  bottom: 8px;
+  left: 0;
+  letter-spacing: .13em;
+}
+
+/* FAQ and footer retain their open editorial treatment. */
+.faq-item summary {
+  min-height: 72px;
+  font-size: 16px;
+}
+
+.faq-answer {
+  padding-bottom: 22px;
+}
+
+.footer-main > p {
+  font-size: 13px;
+}
+
+.footer-nav a {
+  font-size: 12px;
+}
+
+.footer-bottom {
+  font-size: 10px;
+}
+
+/* Compact desktop: keep a real desktop composition and desktop ambient field. */
+@media (min-width: 901px) and (max-width: 1199px) {
+  .ambient-field {
+    background-image: url("../assets/background-v5-desktop.svg");
+  }
+
+  .hero {
+    min-height: 730px;
+    padding-top: 52px;
+  }
+
+  .hero-grid {
+    min-height: 610px;
+    grid-template-columns: minmax(0, 1.02fr) minmax(360px, .98fr);
+    gap: 18px;
+  }
+
+  .hero h1 {
+    font-size: clamp(58px, 5.4vw, 64px);
+  }
+
+  .hero-lead {
+    font-size: 18px;
+  }
+
+  .hero-visual {
+    min-height: 610px;
+  }
+
+  .hero-character {
+    width: 106%;
+    max-height: 720px;
+    transform: translate(3%, 1%);
+  }
+
+  .capability-row {
+    grid-template-columns: 34px minmax(170px, .74fr) minmax(0, 1.26fr);
+    gap: 16px;
+  }
+
+  .architecture-panel {
+    padding: 42px;
+    gap: 28px;
+  }
+
+  .architecture-visual {
+    gap: 8px;
+    padding-inline: 0;
+  }
+
+  .architecture-node {
+    min-height: 82px;
+    padding-inline: 5px;
+    font-size: 9px;
+  }
+
+  .architecture-core {
+    width: 112px;
+    height: 112px;
+  }
+}
+
+/* Tablet portrait: recompose the hero vertically instead of squeezing it. */
+@media (min-width: 641px) and (max-width: 900px) {
+  :root {
+    --gutter: 32px;
+    --content-width: 704px;
+    --space-section: 96px;
+  }
+
+  .ambient-field {
+    background-image: url("../assets/background-v5-tablet.svg");
+  }
+
+  h2 {
+    font-size: clamp(40px, 5.4vw, 44px);
+  }
+
+  .hero {
+    min-height: 0;
+    padding: 62px 0 34px;
+  }
+
+  .hero-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    min-height: 0;
+    gap: 0;
+  }
+
+  .hero-copy {
+    max-width: 690px;
+    padding: 0;
+  }
+
+  .hero h1 {
+    max-width: 670px;
+    font-size: clamp(52px, 7.4vw, 58px);
+  }
+
+  .hero-lead {
+    max-width: 650px;
+    font-size: 18px;
+  }
+
+  .hero-visual {
+    width: min(100%, 560px);
+    height: 500px;
+    min-height: 0;
+    margin: 8px 0 0 auto;
+    justify-content: center;
+  }
+
+  .hero-character {
+    width: auto;
+    height: 100%;
+    max-width: 100%;
+    max-height: 540px;
+    transform: none;
+    object-position: center bottom;
+  }
+
+  .section-heading {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .signals-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px 22px;
+  }
+
+  .capabilities-layout,
+  .faq-layout {
+    grid-template-columns: 1fr;
+    gap: 42px;
+  }
+
+  .capabilities-intro {
+    position: static;
+    max-width: 680px;
+  }
+
+  .capability-row {
+    grid-template-columns: 38px minmax(0, 1fr);
+    gap: 8px 16px;
+  }
+
+  .capability-row p {
+    grid-column: 2;
+  }
+
+  .architecture-panel {
+    grid-template-columns: 1fr;
+    gap: 26px;
+    padding: 40px;
+  }
+
+  .architecture-copy {
+    max-width: 680px;
+  }
+
+  .architecture-visual {
+    width: 100%;
+    min-height: 320px;
+  }
+
+  .process-timeline {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    row-gap: 34px;
+  }
+
+  .process-timeline::before {
+    display: none;
+  }
+
+  .process-step {
+    padding-top: 12px;
+    border-top: 1px solid rgba(178,214,201,.24);
+  }
+
+  .step-marker {
+    top: -7px;
+  }
+
+  .process-step p {
+    max-width: 100%;
+  }
+
+  .responsibility-split {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .footer-main {
+    grid-template-columns: 165px 1fr;
+    gap: 22px;
+  }
+
+  .footer-nav {
+    grid-column: 1 / -1;
+    justify-content: flex-start;
+  }
+}
+
+/* Mobile: preserve the message-first sequence and make the existing diagram vertical. */
+@media (max-width: 640px) {
+  :root {
+    --gutter: 20px;
+    --content-width: 350px;
+    --space-section: 78px;
+  }
+
+  h2 {
+    font-size: clamp(32px, 8.4vw, 36px);
+    line-height: 1.1;
+  }
+
+  .eyebrow {
+    font-size: 11px;
+  }
+
+  .section-lead {
+    font-size: 16px;
+    line-height: 1.7;
+  }
+
+  .hero {
+    min-height: 0;
+    padding: 42px 0 24px;
+  }
+
+  .hero-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .hero-copy {
+    max-width: 100%;
+    padding: 0;
+  }
+
+  .hero h1 {
+    max-width: 540px;
+    margin-bottom: 20px;
+    font-size: clamp(40px, 10.6vw, 44px);
+    line-height: 1.04;
+    letter-spacing: -.058em;
+  }
+
+  .hero-lead {
+    font-size: 17px;
+    line-height: 1.65;
+  }
+
+  .hero-note {
+    font-size: 12px;
+  }
+
+  .hero-principles {
+    gap: 10px 16px;
+    margin-top: 23px;
+  }
+
+  .hero-principles li {
+    font-size: 12px;
+  }
+
+  .hero-visual {
+    width: 100%;
+    height: 450px;
+    min-height: 0;
+    margin: 12px auto 0;
+    overflow: hidden;
+  }
+
+  .hero-character {
+    width: auto;
+    height: 100%;
+    max-width: 100%;
+    max-height: none;
+    transform: none;
+    object-fit: contain;
+    object-position: center bottom;
+  }
+
+  .hero-baseline {
+    margin-top: 12px;
+  }
+
+  .signals-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px 16px;
+  }
+
+  .signal-item {
+    grid-template-columns: 25px minmax(0, 1fr);
+    gap: 9px;
+  }
+
+  .signal-item h3,
+  .capability-row h3 {
+    font-size: 18px;
+  }
+
+  .signal-item p,
+  .capability-row p,
+  .process-step p,
+  .responsibility-side li,
+  .faq-answer p {
+    font-size: 15px;
+    line-height: 1.65;
+  }
+
+  .capability-row {
+    grid-template-columns: 28px minmax(0, 1fr);
+    gap: 7px 12px;
+    padding-block: 22px;
+  }
+
+  .capability-row p {
+    grid-column: 2;
+  }
+
+  .architecture-section {
+    padding-top: 20px;
+  }
+
+  .architecture-panel {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 26px 20px 30px;
+    border-radius: 18px;
+  }
+
+  .architecture-copy h2 {
+    font-size: 34px;
+  }
+
+  .architecture-lead {
+    font-size: 16px;
+  }
+
+  .architecture-visual {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: repeat(5, auto) auto;
+    gap: 12px;
+    min-height: 0;
+    margin-inline: 0;
+    padding: 14px 4px 26px;
+  }
+
+  .architecture-visual::before {
+    top: 22px;
+    right: auto;
+    bottom: 42px;
+    left: 23px;
+    width: 1px;
+    height: auto;
+    background: linear-gradient(180deg, transparent, rgba(52,140,111,.5) 12%, rgba(52,140,111,.5) 88%, transparent);
+  }
+
+  .architecture-node {
+    width: 100%;
+    min-height: 56px;
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: 12px;
+    padding: 11px 14px;
+    border-radius: 12px;
+    font-size: 10px;
+    text-align: left;
+  }
+
+  .architecture-node .node-symbol {
+    width: 24px;
+    flex: 0 0 24px;
+    font-size: 17px;
+  }
+
+  .node-top {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .node-left {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .architecture-core {
+    grid-column: 1;
+    grid-row: 3;
+    width: 100%;
+    height: auto;
+    min-height: 58px;
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: 12px;
+    padding: 10px 14px;
+    border-radius: 12px;
+  }
+
+  .core-mark {
+    font-size: 31px;
+  }
+
+  .architecture-core strong {
+    margin-top: 0;
+    font-size: 10px;
+  }
+
+  .architecture-core small {
+    margin-top: 0;
+    font-size: 10px;
+  }
+
+  .node-right {
+    grid-column: 1;
+    grid-row: 4;
+  }
+
+  .node-bottom {
+    grid-column: 1;
+    grid-row: 5;
+  }
+
+  .node-top::after,
+  .node-left::after,
+  .architecture-core::after,
+  .node-right::after {
+    top: auto;
+    right: auto;
+    bottom: -13px;
+    left: 50%;
+    border-top: 6px solid rgba(52,140,111,.9);
+    border-right: 5px solid transparent;
+    border-bottom: 0;
+    border-left: 5px solid transparent;
+    transform: translateX(-50%);
+  }
+
+  .diagram-label {
+    position: relative;
+    right: auto;
+    bottom: auto;
+    left: auto;
+    grid-column: 1;
+    grid-row: 6;
+    margin-top: 2px;
+    font-size: 10px;
+  }
+
+  .process-timeline {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .process-step {
+    grid-template-columns: 34px minmax(0, 1fr);
+    padding: 0;
+    border: 0;
+  }
+
+  .process-step p {
+    grid-column: 2;
+    max-width: none;
+  }
+
+  .responsibility-split {
+    grid-template-columns: 1fr;
+  }
+
+  .responsibility-side {
+    padding: 27px 0 30px;
+  }
+
+  .responsibility-side + .responsibility-side {
+    padding: 27px 0 30px;
+    border-top: 1px solid rgba(178,214,201,.18);
+    border-left: 0;
+  }
+
+  .faq-item summary {
+    min-height: 66px;
+    font-size: 15px;
+  }
+
+  .faq-answer {
+    padding-right: 18px;
+  }
+
+  .footer-main {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    padding-block: 34px 28px;
+  }
+
+  .footer-main > p {
+    font-size: 13px;
+  }
+}
+
+/* Very narrow devices: keep the same system without compressing labels. */
+@media (max-width: 380px) {
+  .hero h1 {
+    font-size: 38px;
+  }
+
+  .hero-visual {
+    height: 420px;
+  }
+
+  .signals-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .architecture-panel {
+    padding-inline: 16px;
+  }
+}
