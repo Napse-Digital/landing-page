@@ -24,11 +24,11 @@ Follow Napse Foundations, especially the homepage redesign blueprint, Creative E
 ## Motion and 3D
 - Motion supports continuity and feedback, not decoration.
 - Character is a raster asset, not an interactive 3D model.
-- Keep one purposeful Three.js flow illustration in the architecture section with a semantic SVG fallback.
-- Cap DPR, pause offscreen/hidden, dispose resources and respect reduced motion.
-- Scroll reveals must degrade to visible content if JS/IntersectionObserver is unavailable.
+- Use a purposeful 2D SVG architecture flow; do not use ornamental 3D or WebGL for a diagram.
+- Motion is orchestrated with Motion for React; keep reduced-motion and static fallbacks.
+- Scroll reveals must degrade to visible content if JS/Motion/IntersectionObserver is unavailable.
 
 ## Validation
-- Run python tools/validate-site.py and node --check script.js.
+- Run npm run build, python tools/validate-site.py and node --check script.js.
 - Review 1440x900, 1024x768, 768x1024 and 390x844 in a browser.
 - Check full-page continuity, image transparency, logo proportions, menu, FAQ, reduced motion, WebGL fallback and console/network errors.

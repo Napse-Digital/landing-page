@@ -1,6 +1,6 @@
 # Napse Digital Solutions — Homepage
 
-Homepage institucional estática da Napse Digital Solutions. A implementação segue o blueprint de redesign v1 e os documentos normativos de Napse Foundations.
+Homepage institucional da Napse Digital Solutions, com migração incremental para React + Vite e Motion for React. A implementação segue o blueprint de redesign v1 e os documentos normativos de Napse Foundations.
 
 ## Direção implementada
 
@@ -24,21 +24,23 @@ A página não apresenta categorias como produtos prontos nem inventa clientes, 
 - Manrope nos títulos e Inter em texto/UI.
 - Somente os tokens oficiais Design Kit v1.
 
-## Arquitetura, motion e 3D
+## Arquitetura, motion e ilustração
 
-O diagrama da arquitetura é conceitual e rotulado como tal. Uma única cena Three.js representa o fluxo entre contexto, agentes e sistemas. O SVG permanece como fallback. A cena pausa fora da viewport/aba e respeita prefers-reduced-motion.
+O diagrama de arquitetura é 2D, vetorial e semântico. Não há 3D ornamental nem dependência de WebGL para explicar processos. O personagem oficial do hero permanece como asset de marca estático.
 
-Scroll reveals são progressivos: o conteúdo continua visível sem JavaScript ou sem IntersectionObserver.
+React + Motion for React coordenam reveals, stagger e progresso de leitura. O conteúdo continua visível sem JavaScript e com prefers-reduced-motion.
 
 ## Executar e validar
 
 ```bash
-python -m http.server 4173
+npm install
+npm run dev
+npm run build
 python tools/validate-site.py
 node --check script.js
 ```
 
-Abra http://localhost:4173.
+O Vite inicia o preview local em http://localhost:4173. O build de produção é gerado em dist/.
 
 ## SEO e publicação
 

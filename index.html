@@ -20,6 +20,7 @@
   <link rel="preload" as="image" href="./assets/brand-lockup-original.png">
   <link rel="preload" as="image" href="./assets/hero-character.webp" fetchpriority="high">
   <link rel="stylesheet" href="./styles/homepage-v5.css">
+  <link rel="stylesheet" href="./styles/visual-language-v2.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Pular para o conteúdo</a>
@@ -36,6 +37,7 @@
   <div class="page-shell">
     <div class="ambient-field" aria-hidden="true"></div>
     <div class="ambient-light" aria-hidden="true"></div>
+    <div id="napse-motion-root" aria-hidden="true"></div>
 
     <header class="site-header" id="top">
       <div class="container header-inner">
@@ -185,18 +187,25 @@
               <p class="architecture-note">A estrutura visual é conceitual. Os elementos e as conexões reais variam de acordo com o escopo.</p>
             </div>
 
-            <div class="architecture-visual" role="img" aria-label="Diagrama conceitual: processo e contexto alimentam um agente que interage com ferramentas e sistemas, com avaliação das ações.">
-              <div class="architecture-orbit orbit-outer" aria-hidden="true"></div>
-              <div class="architecture-orbit orbit-inner" aria-hidden="true"></div>
-              <div class="architecture-node node-top" aria-hidden="true"><span class="node-symbol">↔</span><span>PROCESSOS</span></div>
-              <div class="architecture-node node-left" aria-hidden="true"><span class="node-symbol">⌘</span><span>DADOS</span></div>
-              <div class="architecture-node node-right" aria-hidden="true"><span class="node-symbol">⌁</span><span>SISTEMAS</span></div>
-              <div class="architecture-node node-bottom" aria-hidden="true"><span class="node-symbol">◌</span><span>CANAIS</span></div>
-              <div class="architecture-core" aria-hidden="true"><span class="core-mark">N</span><strong>AGENTES</strong><small>CONTEXTO + REGRAS</small></div>
-              <svg class="architecture-lines" viewBox="0 0 620 360" aria-hidden="true">
-                <path d="M310 54V112 M112 180H236 M384 180H508 M310 248V306"/>
-                <path d="M310 112V248" class="line-core"/>
-              </svg>
+            <div class="architecture-visual architecture-visual-flow" data-reveal role="img" aria-label="Diagrama conceitual: processos, dados e canais alimentam agentes orientados por contexto e regras, que se conectam aos sistemas.">
+              <div class="architecture-flow" aria-hidden="true">
+                <div class="architecture-inputs">
+                  <span class="architecture-node">PROCESSOS</span>
+                  <span class="architecture-node">DADOS</span>
+                  <span class="architecture-node">CANAIS</span>
+                </div>
+                <svg class="architecture-connectors" viewBox="0 0 620 360" preserveAspectRatio="none">
+                  <path d="M174 78 C226 78 224 148 276 148 M174 180 H276 M174 282 C226 282 224 212 276 212"/>
+                  <path d="M426 180 H520"/>
+                </svg>
+                <div class="architecture-agent">
+                  <strong>AGENTES</strong>
+                  <small>CONTEXTO + REGRAS</small>
+                </div>
+                <div class="architecture-output">
+                  <span class="architecture-node">SISTEMAS</span>
+                </div>
+              </div>
               <span class="diagram-label" aria-hidden="true">ARQUITETURA CONCEITUAL</span>
             </div>
           </div>
@@ -356,5 +365,6 @@
   </div>
 
   <script src="./script.js" defer></script>
+  <script type="module" src="./src/main.jsx"></script>
 </body>
 </html>

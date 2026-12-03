@@ -50,22 +50,6 @@
     });
   }
 
-  // Reveal content progressively. Without JS or IntersectionObserver, everything stays visible.
-  if (!reducedMotion.matches && 'IntersectionObserver' in window) {
-    const targets = [...document.querySelectorAll('[data-reveal]')];
-    const observer = new IntersectionObserver((entries, instance) => {
-      entries.forEach((entry) => {
-        if (!entry.isIntersecting) return;
-        entry.target.classList.add('is-visible');
-        instance.unobserve(entry.target);
-      });
-    }, { threshold: 0.12, rootMargin: '0px 0px -4% 0px' });
-    targets.forEach((element, index) => {
-      element.classList.add('reveal');
-      element.style.setProperty('--reveal-delay', String((index % 3) * 45) + 'ms');
-      observer.observe(element);
-    });
-  }
-
-  // Architecture orbit is rendered with semantic HTML and SVG; no WebGL dependency.
+  // Reveal choreography is owned by the React Motion layer in src/main.jsx.
+  // Content remains visible when JavaScript is unavailable.
 })();
