@@ -19,14 +19,14 @@ A página não apresenta categorias como produtos prontos nem inventa clientes, 
 
 - Fundo Deep Forest contínuo com três composições vetoriais responsivas.
 - Hero com a imagem original de ondas como atmosfera, integrada ao campo global.
-- Personagem com recorte transparente preservado.
+- Hero com topologia operacional 2D em SVG; sem personagem 3D.
 - Logo oficial original PNG RGBA, copiado de Napse Foundations sem crop, redesenho ou filtro.
 - Manrope nos títulos e Inter em texto/UI.
 - Somente os tokens oficiais Design Kit v1.
 
 ## Arquitetura, motion e ilustração
 
-O diagrama de arquitetura é 2D, vetorial e semântico. Não há 3D ornamental nem dependência de WebGL para explicar processos. O personagem oficial do hero permanece como asset de marca estático.
+O diagrama de arquitetura é 2D, vetorial e semântico. Não há 3D ornamental nem dependência de WebGL para explicar processos. A arte 3D anterior permanece apenas como ativo arquivado, fora da homepage.
 
 React + Motion for React coordenam reveals, stagger e progresso de leitura. O conteúdo continua visível sem JavaScript e com prefers-reduced-motion.
 

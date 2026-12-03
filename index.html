@@ -18,7 +18,6 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
   <link rel="icon" type="image/png" href="./assets/favicon.png">
   <link rel="preload" as="image" href="./assets/brand-lockup-original.png">
-  <link rel="preload" as="image" href="./assets/hero-character.webp" fetchpriority="high">
   <link rel="stylesheet" href="./styles/homepage-v5.css">
   <link rel="stylesheet" href="./styles/visual-language-v2.css">
 </head>
@@ -98,9 +97,50 @@
             </ul>
           </div>
 
-          <div class="hero-visual" aria-label="Personagem visual da Napse">
-            <div class="hero-halo" aria-hidden="true"></div>
-            <img class="hero-character" src="./assets/hero-character.webp" alt="Personagem humanoide translúcido com cérebro luminoso esmeralda e jaqueta técnica da Napse" width="1024" height="1536" fetchpriority="high" decoding="async">
+          <div class="hero-visual hero-visual--diagram" aria-hidden="true">
+            <div class="hero-system-frame" data-reveal>
+              <svg class="hero-system-svg" viewBox="0 0 640 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="hero-surface" x1="72" y1="42" x2="570" y2="470" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#9BC7B8" stop-opacity=".13"/>
+                    <stop offset="1" stop-color="#1E443A" stop-opacity=".18"/>
+                  </linearGradient>
+                  <radialGradient id="hero-core-light" cx="0" cy="0" r="1" gradientTransform="translate(320 258) rotate(90) scale(150)" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#9BC7B8" stop-opacity=".18"/>
+                    <stop offset="1" stop-color="#9BC7B8" stop-opacity="0"/>
+                  </radialGradient>
+                </defs>
+                <rect x="22" y="22" width="596" height="476" rx="28" fill="url(#hero-surface)" stroke="#B2D6C9" stroke-opacity=".22"/>
+                <circle cx="320" cy="258" r="150" fill="url(#hero-core-light)"/>
+                <path class="hero-system-path" d="M174 142C226 142 236 202 270 224M174 378C226 378 236 316 270 294M466 142C414 142 404 202 370 224M466 378C414 378 404 316 370 294" stroke="#9BC7B8" stroke-opacity=".54" stroke-width="1.6" stroke-dasharray="5 8"/>
+                <path d="M320 182V334" stroke="#9BC7B8" stroke-opacity=".24" stroke-width="1.2"/>
+                <g>
+                  <rect x="66" y="104" width="108" height="76" rx="15" fill="#F0F4F2" fill-opacity=".08" stroke="#B2D6C9" stroke-opacity=".36"/>
+                  <circle cx="92" cy="128" r="6" stroke="#B2D6C9" stroke-width="1.5"/>
+                  <path d="M108 128H148M82 151H148M82 161H128" stroke="#B2D6C9" stroke-width="1.5" stroke-linecap="round"/>
+                </g>
+                <g>
+                  <rect x="66" y="340" width="108" height="76" rx="15" fill="#F0F4F2" fill-opacity=".08" stroke="#B2D6C9" stroke-opacity=".36"/>
+                  <path d="M88 359C88 353 152 353 152 359V397C152 403 88 403 88 397V359Z" stroke="#B2D6C9" stroke-width="1.5"/>
+                  <path d="M88 370C88 376 152 376 152 370M88 382C88 388 152 388 152 382" stroke="#B2D6C9" stroke-width="1.5"/>
+                </g>
+                <g>
+                  <rect x="466" y="104" width="108" height="76" rx="15" fill="#F0F4F2" fill-opacity=".08" stroke="#B2D6C9" stroke-opacity=".36"/>
+                  <rect x="490" y="122" width="60" height="40" rx="6" stroke="#B2D6C9" stroke-width="1.5"/>
+                  <path d="M502 135H538M502 147H528" stroke="#B2D6C9" stroke-width="1.5" stroke-linecap="round"/>
+                </g>
+                <g>
+                  <rect x="466" y="340" width="108" height="76" rx="15" fill="#F0F4F2" fill-opacity=".08" stroke="#B2D6C9" stroke-opacity=".36"/>
+                  <path d="M493 380L510 396L545 360" stroke="#B2D6C9" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                </g>
+                <circle cx="320" cy="258" r="84" fill="#081715" fill-opacity=".48" stroke="#9BC7B8" stroke-opacity=".42" stroke-width="1.4"/>
+                <circle cx="320" cy="258" r="62" stroke="#B2D6C9" stroke-opacity=".26" stroke-dasharray="3 7"/>
+                <path d="M292 258H348M320 230V286M300 238L340 278M340 238L300 278" stroke="#B2D6C9" stroke-opacity=".86" stroke-width="1.5" stroke-linecap="round"/>
+                <circle cx="320" cy="258" r="8" fill="#9BC7B8"/>
+                <circle cx="320" cy="258" r="3" fill="#F0F4F2"/>
+                <circle cx="410" cy="310" r="4" fill="#348C6F"/>
+              </svg>
+            </div>
           </div>
         </div>
 
