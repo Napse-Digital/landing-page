@@ -1,6 +1,6 @@
 import archiver from "archiver";
-import { createWriteStream, existsSync, mkdirSync } from "node:fs";
-import { dirname, resolve } from "node:path";
+import { createWriteStream, existsSync, mkdirSync, readdirSync } from "node:fs";
+import { dirname, relative, resolve, sep } from "node:path";
 import { once } from "node:events";
 
 const root = process.cwd();
@@ -16,29 +16,24 @@ archive.on("warning", (error) => {
 archive.on("error", (error) => { throw error; });
 archive.pipe(output);
 
-const sourceFiles = [
-  "AGENTS.md",
-  "README.md",
-  "index.html",
-  "package.json",
-  "vite.config.js",
-  "script.js",
-  "src",
-  "styles",
-  "assets",
-  "docs",
-];
-for (const entry of sourceFiles) {
-  if (!existsSync(resolve(root, entry))) continue;
-  if (entry === "assets" || entry === "src" || entry === "styles" || entry === "docs") {
-    archive.directory(resolve(root, entry), `napse-homepage-v2/${entry}`);
-  } else {
-    archive.file(resolve(root, entry), { name: `napse-homepage-v2/${entry}` });
+const addTree = (folder, archivePrefix) => {
+  for (const item of readdirSync(folder, { withFileTypes: true })) {
+    const absolute = resolve(folder, item.name);
+    const rel = relative(root, absolute).split(sep).join("/");
+    if (rel === "dist/downloads" || rel.startsWith("dist/downloads/")) continue;
+    const archiveName = `${archivePrefix}/${relative(root, absolute).split(sep).join("/")}`;
+    if (item.isDirectory()) addTree(absolute, archivePrefix);
+    else if (item.isFile()) archive.file(absolute, { name: archiveName });
   }
+};
+
+for (const path of ["AGENTS.md", "README.md", "index.html", "package.json", "vite.config.js", "script.js", "src", "styles", "assets", "docs"]) {
+  const absolute = resolve(root, path);
+  if (!existsSync(absolute)) continue;
+  if (path === "src" || path === "styles" || path === "assets" || path === "docs") addTree(absolute, "napse-homepage-v2");
+  else archive.file(absolute, { name: `napse-homepage-v2/${path}` });
 }
-archive.directory(resolve(root, "dist"), "napse-homepage-v2/dist", {
-  filter: (entry) => !entry.name.startsWith("downloads/"),
-});
+addTree(resolve(root, "dist"), "napse-homepage-v2");
 
 await archive.finalize();
 await once(output, "close");
