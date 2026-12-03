@@ -43,3 +43,41 @@ html{scroll-behavior:smooth}body{font-size:16px;line-height:1.65}
 @media(max-width:900px){.hero-grid{grid-template-columns:minmax(0,1fr) minmax(300px,.9fr);gap:24px;min-height:610px}.hero-system-frame{border-radius:22px}}
 @media(max-width:640px){.hero-grid{display:flex;flex-direction:column;align-items:stretch;min-height:0;gap:28px}.hero-copy{order:1;max-width:100%}.hero-visual--diagram{order:2;max-width:480px}.hero-system-frame{aspect-ratio:1.18}.hero h1{font-size:clamp(40px,9.4vw,46px);line-height:1.06}}
 @media(prefers-reduced-motion:reduce){.hero-system-path{animation:none}}
+
+/* Shared soft-sage plane across context + capabilities. Long fades overlap so the field never restarts at section edges. */
+.context-section::before,
+.capabilities-section::before{
+  content:"";
+  position:absolute;
+  z-index:0;
+  inset:-5.5rem 0;
+  pointer-events:none;
+  background:
+    radial-gradient(ellipse 64% 46% at 18% 34%,rgba(155,199,184,.18),transparent 74%),
+    radial-gradient(ellipse 58% 42% at 82% 72%,rgba(109,158,143,.10),transparent 72%),
+    linear-gradient(180deg,rgba(240,244,242,0),var(--surface-sage-soft) 12%,var(--surface-sage-soft) 88%,rgba(240,244,242,0));
+  -webkit-mask-image:linear-gradient(180deg,transparent 0%,#000 9%,#000 91%,transparent 100%);
+  mask-image:linear-gradient(180deg,transparent 0%,#000 9%,#000 91%,transparent 100%);
+}
+.context-section>.container,
+.capabilities-section>.container{position:relative;z-index:1}
+.context-section .section-index,
+.capabilities-section .section-index{color:var(--forest)}
+.context-section .section-index i,
+.capabilities-section .section-index i{background:color-mix(in srgb,var(--forest) 32%,transparent)}
+.context-section .eyebrow,
+.capabilities-section .eyebrow{color:var(--forest)}
+.context-section .heading-copy h2,
+.capabilities-section .capabilities-intro h2{color:var(--ink)}
+.context-section .section-lead,
+.capabilities-section .capabilities-intro p{color:var(--body-light)}
+.context-section .signal-item,
+.capabilities-section .capability-row{
+  border-color:color-mix(in srgb,var(--forest) 17%,transparent);
+  box-shadow:0 14px 38px rgba(8,23,21,.075);
+}
+.context-section .signal-item{background:linear-gradient(145deg,var(--surface-sage-raised),var(--surface-mint-wash))}
+.capabilities-section .capability-row{background:linear-gradient(145deg,var(--surface-sage-raised),var(--surface-mint-wash))}
+@media(max-width:640px){
+  .context-section::before,.capabilities-section::before{inset:-3.5rem 0}
+}
