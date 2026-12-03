@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" fill="none">
+  <title>Responsibility boundary</title><desc>Two clearly separated responsibility domains connected by a controlled technical interface.</desc>
+  <rect x="60" y="62" width="450" height="396" rx="26" fill="#F0F4F2" fill-opacity=".055" stroke="#9BC7B8" stroke-opacity=".48" stroke-width="2"/>
+  <rect x="690" y="62" width="450" height="396" rx="26" fill="#1E443A" fill-opacity=".72" stroke="#9BC7B8" stroke-opacity=".48" stroke-width="2"/>
+  <path d="M510 260H690" stroke="#9BC7B8" stroke-width="2" stroke-dasharray="6 9"/>
+  <rect x="546" y="220" width="108" height="80" rx="18" fill="#305B4F" stroke="#B2D6C9" stroke-width="2"/>
+  <path d="M578 260H622M600 238V282" stroke="#B2D6C9" stroke-width="2" stroke-linecap="round"/>
+  <g stroke="#B2D6C9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="128" y="132" width="132" height="82" rx="12"/><path d="M150 156H238M150 176H220"/>
+    <circle cx="326" cy="174" r="30"/><path d="M326 158V190M310 174H342"/>
+    <rect x="128" y="294" width="132" height="82" rx="12"/><path d="M150 316H238M150 336H220M150 356H230"/>
+    <rect x="760" y="132" width="132" height="82" rx="12"/><path d="M782 156H870M782 176H852"/>
+    <path d="M958 144L988 174L958 204L928 174L958 144Z"/>
+    <rect x="760" y="294" width="132" height="82" rx="12"/><path d="M782 316H870M782 336H852M782 356H862"/>
+  </g>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" fill="none">
+  <title>Engineering journey</title><desc>Five connected stages form a continuous delivery path.</desc>
+  <path d="M110 170H1090" stroke="#6D9E8F" stroke-width="2" stroke-dasharray="7 10"/>
+  <g fill="#1E443A" stroke="#9BC7B8" stroke-width="2">
+    <rect x="40" y="104" width="184" height="132" rx="18"/><rect x="280" y="104" width="184" height="132" rx="18"/><rect x="520" y="104" width="184" height="132" rx="18"/><rect x="760" y="104" width="184" height="132" rx="18"/><rect x="1000" y="104" width="160" height="132" rx="18"/>
+  </g>
+  <g stroke="#B2D6C9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="132" cy="170" r="28"/><path d="M120 170H144M132 158V182"/>
+    <path d="M344 148H400M344 170H400M344 192H382"/>
+    <path d="M612 145L640 170L612 195L584 170L612 145Z"/>
+    <path d="M824 150H880V190H824Z"/><path d="M836 162H868M836 176H860"/>
+    <path d="M1044 172L1064 192L1112 144"/>
+  </g>
+  <g fill="#348C6F"><circle cx="252" cy="170" r="5"/><circle cx="492" cy="170" r="5"/><circle cx="732" cy="170" r="5"/><circle cx="972" cy="170" r="5"/></g>
+</svg>
