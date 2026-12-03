@@ -35,6 +35,7 @@ for (const path of ["AGENTS.md", "README.md", "index.html", "package.json", "vit
 }
 addTree(resolve(root, "dist"), "napse-homepage-v2");
 
+const closed = once(output, "close");
 await archive.finalize();
-await once(output, "close");
+await closed;
 process.stdout.write(`Created ${destination}\\n`);
