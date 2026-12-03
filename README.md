@@ -53,3 +53,17 @@ A página está em estado de revisão e usa noindex/nofollow até a confirmaçã
 - [Creative Engineering Spec](https://github.com/Napse-Digital/napse-foundations/blob/main/design/creative-engineering-spec.md)
 - [Claims Register](https://github.com/Napse-Digital/napse-foundations/blob/main/content/claims-register.md)
 - [Interaction Spec](https://github.com/Napse-Digital/napse-foundations/blob/main/ux/interaction-spec.md)
+
+
+## Pacote de avaliação
+
+O build também gera `dist/downloads/napse-design-engineering-v2.zip`, com o código-fonte, os assets e o build de produção. O arquivo é destinado à avaliação e não altera a produção.
+
+Para executar localmente após extrair:
+
+```bash
+npm install
+npm run dev
+```
+
+Não abra `index.html` diretamente via `file://`: Vite/ES modules precisam de servidor local. Para servir somente o build, use `npm run build` e `npm run preview`.

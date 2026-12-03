@@ -5,9 +5,10 @@
   "type": "module",
   "scripts": {
     "dev": "vite --host 0.0.0.0 --port 4173",
-    "build": "vite build",
+    "build": "vite build && node tools/package-preview.mjs",
     "preview": "vite preview --host 0.0.0.0 --port 4173",
-    "check:js": "node --check script.js"
+    "check:js": "node --check script.js",
+    "package:preview": "node tools/package-preview.mjs"
   },
   "dependencies": {
     "motion": "^12.23.24",
@@ -15,6 +16,7 @@
     "react-dom": "^19.2.1"
   },
   "devDependencies": {
-    "vite": "^7.1.12"
+    "vite": "^7.1.12",
+    "archiver": "^7.0.1"
   }
 }
