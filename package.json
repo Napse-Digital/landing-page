@@ -17,6 +17,6 @@
   },
   "devDependencies": {
     "vite": "^7.1.12",
-    "archiver": "^8.0.0"
+    "fflate": "^0.8.2"
   }
 }
