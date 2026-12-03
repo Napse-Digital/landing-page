@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import React, { useEffect } from "react";
 import { createRoot } from "react-dom/client";
 import { motion, useReducedMotion, useScroll, useSpring, useTransform } from "motion/react";
 import { animate, inView } from "motion";
